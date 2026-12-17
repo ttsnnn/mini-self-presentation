@@ -1,0 +1,37 @@
+.section-hobby {
+  margin: 100px 150px 30px 150px;
+}
+
+.f1-content {
+  font-size: 18px;
+}
+
+.hobby-blocks {
+  display: flex;
+  justify-content: space-between;
+  margin: 30px 150px 100px 150px;
+  gap: 30px;
+}
+
+.hobby-card {
+  background-color: #222;
+  padding: 15px;
+  border-radius: 12px;
+  width: 48%;
+  border: 1px solid #333;
+}
+
+.hobby-card h4 {
+  color: #21abcd;
+  margin: 15px 0 10px 0;
+}
+
+table {
+  border-collapse: collapse;
+  margin-top: 20px;
+  overflow: hidden;
+}
+
+table td {
+  border: 1px solid #444;
+}

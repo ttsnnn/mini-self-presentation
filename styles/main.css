@@ -1,0 +1,65 @@
+.section-1 {
+  margin: 100px 150px 30px 150px;
+  display: flex;
+  align-items: top;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.photo-me {
+  margin-top: 77px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+  object-fit: cover;
+  object-position: center;
+}
+
+.introduction,
+.title {
+  color: rgb(122, 122, 122);
+}
+
+.title {
+  margin-left: 10px;
+}
+
+.buttons-skills {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-left: 170px;
+}
+
+.buttons-container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-top: -20px;
+}
+
+.button {
+  border: 1px solid #21abcd; 
+  padding: 12px 24px;
+  background-color: transparent; 
+  color: #21abcd;
+  border-radius: 8px;
+  transition: all 0.3s ease; 
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.button:hover {
+  background-color: #21abcd;
+  color: #1a1a1a;
+  box-shadow: 0 0 15px rgba(33, 171, 205, 0.4);
+  transform: translateY(-2px); 
+}
+
+.my-skills {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin: 0 150px 30px 0;
+  gap: 120px;
+}

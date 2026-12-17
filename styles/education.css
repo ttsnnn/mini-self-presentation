@@ -1,0 +1,26 @@
+.education-section {
+  margin: 100px 100px 30px 100px;
+}
+
+.text-img {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  line-height: 1.2;
+
+  background-color: rgb(99, 99, 99);
+  border-radius: 2px;
+  padding: 10px 30px;
+  border-left: 10px solid orange;
+  border-right: 10px solid orange;
+}
+
+table {
+    margin-top: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+th {
+    text-transform: uppercase;
+    font-size: 14px;
+}

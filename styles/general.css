@@ -1,0 +1,22 @@
+body {
+  font-family: Roboto, arial;
+  color: rgb(189, 189, 189);
+  background-color: rgb(26, 26, 26);
+}
+
+a {
+  text-decoration: none;
+  color: rgb(204, 204, 204);
+  font-family: Roboto, arial;
+  font-weight: 400;
+  cursor: pointer;
+  transition: color 0.15s;
+}
+
+a:hover {
+  color: rgb(148, 148, 148);
+}
+
+main {
+  padding-bottom: 60px;
+}

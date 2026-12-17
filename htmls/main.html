@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Main Page</title>
+
+  <!-- Посилання на файли css -->
+  <link rel="stylesheet" href="../styles/main.css">
+  <link rel="stylesheet" href="../styles/general.css">
+  <link rel="stylesheet" href="../styles/header.css">
+  <link rel="stylesheet" href="../styles/footer.css">
+
+  <!-- Посилання на шрифт -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <!-- Header сторінки -->
+  <header class="header">
+    <a href="main.html">Головна</a>
+    <a href="hobby.html">Про себе</a>
+    <a href="education.html">Навчання</a>
+  </header>
+
+  <main>
+    <!-- Інформація про себе з форматуванням тексту -->
+    <section class="section-1">
+      <img src="../pictures/me.jpg" class="photo-me" alt="Моє фото" width="230" height="230">
+
+      <div class="section-1-text">
+        <h3 align="center" class="introduction">Матвійчук Тетяна Едуардівна</h3>
+        <h4 align="center" class="introduction">Студентка 3-го курсу ДНУ ім. Олеся Гончара</h4>
+
+        <p>
+          Мене звати Тетяна, і наразі я здобуваю освіту за спеціальністю
+          <font color="#21abcd"><b>126 &laquo;Інформаційні системи та технології&raquo;</b></font>
+          Моя головна мета &mdash; закінчити університет <u>з відзнакою</u>, тому я приділяю значну увагу
+          <em>якості виконання</em> кожної практичної роботи.
+        </p>
+
+        <p>
+          <font color="#21abcd"><strong>Чому я обрала шлях Frontend Developer?</strong></font><br>
+          Процес розробки інтерфейсів захоплює мене своєю динамічністю. Використовуючи мови
+          <strong>HTML</strong>, <strong>CSS</strong> та <strong>JavaScript</strong>, я можу створити сайт зі своїм
+          інтерфейсом, а далі додати інтерактив для функціональності. Для мене важливо не просто написати код,
+          а проаналізувати, як саме користувач буде взаємодіяти з елементами сторінки.
+        </p>
+
+        <p>
+          Окрім програмування, я активно вивчаю роботу з базами даних та системний аналіз.
+          Я вважаю, що сучасний розробник має бути універсальним фахівцем.
+          Більше інформації про мій навчальний заклад ви можете знайти на
+          <a href="https://www.dnu.dp.ua/"
+            style="text-decoration: underline; color: rgb(107, 152, 179);"><cite>офіційній сторінці ДНУ</cite></a>
+        </p>
+      </div>
+    </section>
+
+    <section class="buttons-skills">
+      <div class="buttons-container">
+        <a href="hobby.html" class="button">Мої захоплення</a>
+        <a href="education.html" class="button">Моє навчання</a>
+      </div>
+
+      <div class="my-skills">
+        <div class="left-section-skills">
+          <h3 class="title">Полюбляю:</h3>
+          <ol type="circle">
+            <li>вирішувати завдання,</li>
+            <li>реалізовувати проєкти різної складності,</li>
+            <li>створювати нові інтферфейси,</li>
+            <li>працювати з базами даних,</li>
+            <li>аналізувати ці дані.</li>
+          </ol>
+        </div>
+
+        <div class="right-section-skills">
+          <h3 class="title">План розвитку:</h3>
+          <ul type="circle" class="pre-plan">
+            <li>вирішувати завдання,</li>
+            <li>реалізовувати проєкти різної складності,</li>
+            <li>створювати нові інтферфейси,</li>
+            <li>працювати з базами даних,</li>
+            <li>аналізувати ці дані.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer сторінки -->
+  <footer class="footer">
+    <!-- Ліва частина footer -->
+    <div class="footer-left">
+      <span class="footer-name">Матвійчук Тетяна Едуардівна</span>
+      <span class="footer-name">ПТ-23-1</span>
+      <span class="footer-name">3 курс</span>
+    </div>
+
+    <!-- Права частина footer -->
+    <div class="footer-right">
+      <a href="https://www.instagram.com/ttannjaa?igsh=cHl0ejQ2Y2tlc3hk&utm_source=qr" target="_blank"><img
+          src="../pictures/insta.png" class="logo"></a>
+      <a href="https://www.instagram.com/ttannjaa?igsh=cHl0ejQ2Y2tlc3hk&utm_source=qr" target="_blank">Instagram</a>
+      <a href="https://www.facebook.com/share/1HnzHysRWi/?mibextid=wwXIfr" target="_blank"><img
+          src="../pictures/facebook-13.png" class="logo"></a>
+      <a href="https://www.facebook.com/share/1HnzHysRWi/?mibextid=wwXIfr" target="_blank">Facebook</a>
+      <a href="https://web.telegram.org/" target="_blank"><img src="../pictures/telegram.png" class="logo"></a>
+      <a href="https://web.telegram.org/" target="_blank">Telegram</a>
+    </div>
+  </footer>
+</body>
+
+</html>
